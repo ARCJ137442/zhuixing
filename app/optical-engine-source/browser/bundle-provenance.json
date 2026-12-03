@@ -1,8 +1,8 @@
 {
   "engineVersion": "0.3.1",
   "engineName": "optical-fit-experimental",
-  "bundleSha256": "e633eededde721bd49ed50953e6935d0ea87f807ebcd9f8fadaf7ad438b9d842",
-  "bundleBytes": 1366335,
+  "bundleSha256": "8e71c8bb932c9c25f8fecafe9016b1f7e8dd61b190d7f7aeea84621edbce38bc",
+  "bundleBytes": 1366137,
   "assetsSha256": "da1c81131dd81dacd50ee605d18f5b8e09b72b53458b2bf3b742245dfa4d72c9",
   "assetCount": 479,
   "fonts": [
