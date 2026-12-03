@@ -1,0 +1,35 @@
+{
+  "source": "0.4.0 (origin/main d645515) + vector composition port",
+  "sanitized_html_sha256": "7fad5c9303bf8080b1092c2bab5c86dfd17285bb8ecf2a13b886b9901467c01a",
+  "identical_runtime_scripts": null,
+  "release_status": "unpublished-vector-composition-candidate",
+  "known_regressions": {
+    "required": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "files": {
+    "app/document.md": "d8006f1d6690d3a42c08c29c57e1f95170c3418010c7dbcb2cefbe5085d7ac15",
+    "app/index.html": "7fad5c9303bf8080b1092c2bab5c86dfd17285bb8ecf2a13b886b9901467c01a",
+    "app/optical-browser.js": "8e71c8bb932c9c25f8fecafe9016b1f7e8dd61b190d7f7aeea84621edbce38bc",
+    "app/optical-engine-source/FONT-LICENSE-SourceHanSerif.txt": "42cf76ed410ee6b070f5f84b8fd45e2e9fa98c32e74f4f88c69754432bdfa297",
+    "app/optical-engine-source/assets.json": "da1c81131dd81dacd50ee605d18f5b8e09b72b53458b2bf3b742245dfa4d72c9",
+    "app/optical-engine-source/browser/bundle-provenance.json": "8f15635ff6cbe7044c5a9023423ec0dc3c02aa29ea7f169057e18853c61d0103",
+    "app/optical-engine-source/browser/optical-browser.js": "8e71c8bb932c9c25f8fecafe9016b1f7e8dd61b190d7f7aeea84621edbce38bc",
+    "app/optical-engine-source/generated-assets-report.json": "07ba0b24df6c9c35384702d18cae705ad56da8c72e12b6fdbc6137dca32fadad",
+    "app/optical-engine-source/optical.cjs": "fc49283330d1d2417cdcc5af7fc3babf0287de789731fc7ad7ed215e5bd879c6",
+    "app/optical-engine-source/provenance.json": "2a74d09d1939964a636526888cef428d369edf928763772ded5f0fbd4dffbbf9",
+    "app/recursive-audit-results.json": "098199addd79030493f1efa507f18922fa51b7de91536b16c1e343fe9c23fc4f",
+    "app/recursive-ids-provenance.json": "9e526c97f3007ac0ecad76cfe32e4eb947f435dc9ed6e35684b0d9045394ea8c",
+    "app/recursive-ids.rows.json": "79756aa8115c7b721254575c0973feabf7180270078ebe424c9ece5a728102e7",
+    "app/scripts/build_optical_assets.py": "5334126da6499a37986fcb1c5a37fce8eaee5e57419dc13f6bfaef7f12598a21",
+    "docs/FIX-0.4.0-VECTOR-COMPOSITION.md": "1f7722ddd1ee652add803006c436be4ff635e9207531d909f932204ebd68c393",
+    "docs/ZITOOLS-RENDERING-NOTES.md": "752243b357903a55a1c8c1d104734aabfb676f9ab9a409a5be1f7dedb2317121",
+    "tests/engine/target-lock.json": "5824e7bbc6d6a9078e6c9b20f3e41af15a8396e7aea80abb2f7863d6825303af",
+    "tests/known-regressions/current-target.json": "4875de10ac43727eb2857a1f39c9a9895aacfb3c75e2f567ab41d19171c15f21"
+  },
+  "recursive_rows": {
+    "count": 11338,
+    "characters": 11010
+  }
+}

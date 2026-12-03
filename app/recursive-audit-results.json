@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-10-25T12:02:01.596Z",
-  "sourceSHA256": "bbb26b460fb10dd5b1c0323135a8fab2deb699d1437e8ef3827a7fba54779486",
-  "candidateSHA256": "a0a78089cf009c21b9fef76ebc8b25d056c29c18633c8bf6045aa5a0f7400b20",
+  "timestamp": "2026-12-03T18:34:05.207Z",
+  "sourceSHA256": "42c8dcfdbedfe086892887dced6e64792fb9b3a205cd50dfcfece9a55fc9370a",
+  "candidateSHA256": "9fe9058dbb077834e4929827c0b9b62ca0a6ef7bf285481aaf98f27abe6fed7d",
   "checks": [
     {
       "name": "embedded module exactly matches maintained source module",
@@ -107,9 +107,9 @@
       "examples": []
     },
     "stats": {
-      "characters": 11008,
-      "directExpressions": 11334,
-      "normalForms": 11988,
+      "characters": 11010,
+      "directExpressions": 11336,
+      "normalForms": 11990,
       "blockedCharacters": 1,
       "ambiguousDirect": 0
     },

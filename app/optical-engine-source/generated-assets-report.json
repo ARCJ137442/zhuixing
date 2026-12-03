@@ -1,0 +1,2447 @@
+{
+  "schemaVersion": 1,
+  "fonts": [
+    {
+      "family": "Source Han Serif CN",
+      "subfamily": "Regular",
+      "version": "Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590",
+      "postscriptName": "SourceHanSerifCN-Regular",
+      "source": "https://github.com/adobe-fonts/source-han-serif",
+      "license": "SIL Open Font License 1.1",
+      "fontSha256": "8c475e5cad6e836ddead05e73da7c184b0e11f13ddeef679348e784875426030",
+      "fileName": "SourceHanSerifCN-Regular.otf",
+      "copyright": "Copyright © 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'."
+    },
+    {
+      "family": "Source Han Serif SC",
+      "subfamily": "Regular",
+      "version": "Version 2.001;hotconv 1.1.0;makeotfexe 2.6.0",
+      "postscriptName": "SourceHanSerifSC-Regular",
+      "source": "https://github.com/adobe-fonts/source-han-serif",
+      "license": "SIL Open Font License 1.1",
+      "fontSha256": "9207aaa7dbfbb7e32e78ec45e4614ae19a43811f19601a7d64764d3e5bc5fccc",
+      "fileName": "SourceHanSerifSC-Regular.otf",
+      "copyright": "© 2017-2022 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'."
+    }
+  ],
+  "existingCount": 179,
+  "addedCount": 300,
+  "totalCount": 479,
+  "targetNew": 300,
+  "selection": "priority characters first, then missing leaves by descending frequency in recursive-ids.rows.json; unavailable glyphs skipped",
+  "addedCharacters": [
+    "⺈",
+    "⺊",
+    "⺝",
+    "〢",
+    "㝉",
+    "㝵",
+    "䀠",
+    "䖵",
+    "丁",
+    "丂",
+    "丅",
+    "丆",
+    "专",
+    "东",
+    "严",
+    "丨",
+    "串",
+    "丷",
+    "丿",
+    "么",
+    "乍",
+    "乎",
+    "乙",
+    "乞",
+    "亅",
+    "予",
+    "争",
+    "事",
+    "亍",
+    "于",
+    "亏",
+    "云",
+    "井",
+    "仑",
+    "付",
+    "代",
+    "伏",
+    "作",
+    "儿",
+    "党",
+    "兰",
+    "兵",
+    "冂",
+    "冋",
+    "再",
+    "冖",
+    "凶",
+    "出",
+    "刑",
+    "列",
+    "利",
+    "制",
+    "則",
+    "剌",
+    "加",
+    "劦",
+    "助",
+    "劫",
+    "劳",
+    "動",
+    "勞",
+    "勹",
+    "勾",
+    "勿",
+    "匊",
+    "匡",
+    "升",
+    "卓",
+    "单",
+    "卖",
+    "占",
+    "卡",
+    "卢",
+    "卩",
+    "卬",
+    "历",
+    "厓",
+    "厘",
+    "原",
+    "厷",
+    "参",
+    "句",
+    "另",
+    "只",
+    "召",
+    "台",
+    "右",
+    "司",
+    "吅",
+    "吉",
+    "吊",
+    "名",
+    "后",
+    "向",
+    "吕",
+    "君",
+    "否",
+    "吾",
+    "呂",
+    "员",
+    "呙",
+    "咸",
+    "品",
+    "哉",
+    "員",
+    "問",
+    "單",
+    "囊",
+    "囙",
+    "回",
+    "囟",
+    "固",
+    "國",
+    "圣",
+    "在",
+    "壯",
+    "壽",
+    "多",
+    "头",
+    "奇",
+    "如",
+    "妟",
+    "姜",
+    "威",
+    "嬰",
+    "存",
+    "孟",
+    "孱",
+    "宾",
+    "寻",
+    "封",
+    "對",
+    "尔",
+    "尚",
+    "尹",
+    "局",
+    "居",
+    "屈",
+    "屏",
+    "岁",
+    "岂",
+    "岡",
+    "岩",
+    "岸",
+    "巛",
+    "川",
+    "州",
+    "巿",
+    "帀",
+    "布",
+    "希",
+    "帛",
+    "師",
+    "常",
+    "幸",
+    "开",
+    "弁",
+    "弄",
+    "弋",
+    "式",
+    "引",
+    "弗",
+    "弟",
+    "彡",
+    "彭",
+    "彳",
+    "從",
+    "必",
+    "忌",
+    "志",
+    "忽",
+    "思",
+    "怱",
+    "息",
+    "患",
+    "惠",
+    "惡",
+    "戉",
+    "戊",
+    "戋",
+    "戌",
+    "我",
+    "戒",
+    "戔",
+    "折",
+    "报",
+    "敕",
+    "斗",
+    "斤",
+    "斩",
+    "斬",
+    "斯",
+    "旧",
+    "早",
+    "旬",
+    "旱",
+    "昌",
+    "昏",
+    "易",
+    "昔",
+    "昜",
+    "星",
+    "昬",
+    "是",
+    "昷",
+    "晃",
+    "普",
+    "曲",
+    "曳",
+    "曹",
+    "析",
+    "枚",
+    "欣",
+    "欶",
+    "武",
+    "歹",
+    "歺",
+    "母",
+    "每",
+    "毕",
+    "氏",
+    "民",
+    "氣",
+    "江",
+    "法",
+    "灬",
+    "烏",
+    "焉",
+    "無",
+    "牟",
+    "狂",
+    "甹",
+    "異",
+    "當",
+    "畺",
+    "畾",
+    "疌",
+    "盍",
+    "盾",
+    "眉",
+    "睪",
+    "矛",
+    "知",
+    "磊",
+    "禹",
+    "禺",
+    "缶",
+    "罗",
+    "罢",
+    "義",
+    "而",
+    "耑",
+    "肉",
+    "臣",
+    "芻",
+    "蜀",
+    "行",
+    "覀",
+    "貞",
+    "貢",
+    "責",
+    "貴",
+    "買",
+    "賁",
+    "賏",
+    "質",
+    "贡",
+    "责",
+    "贵",
+    "赖",
+    "赞",
+    "路",
+    "軍",
+    "连",
+    "镸",
+    "間",
+    "间",
+    "阜",
+    "阿",
+    "面",
+    "韦",
+    "韯",
+    "韱",
+    "风",
+    "飛",
+    "飞",
+    "首",
+    "髟",
+    "魯",
+    "鹵",
+    "龸",
+    "𠂉",
+    "𠂤",
+    "𠃌",
+    "𠃍",
+    "𠦝",
+    "𠮟",
+    "𢦏",
+    "𦥯",
+    "𧾷"
+  ],
+  "characterSource": {
+    "⺈": "SourceHanSerifCN-Regular.otf",
+    "⺊": "SourceHanSerifCN-Regular.otf",
+    "⺝": "SourceHanSerifCN-Regular.otf",
+    "〢": "SourceHanSerifCN-Regular.otf",
+    "㝉": "SourceHanSerifCN-Regular.otf",
+    "㝵": "SourceHanSerifCN-Regular.otf",
+    "䀠": "SourceHanSerifCN-Regular.otf",
+    "䖵": "SourceHanSerifCN-Regular.otf",
+    "丁": "SourceHanSerifCN-Regular.otf",
+    "丂": "SourceHanSerifCN-Regular.otf",
+    "丅": "SourceHanSerifCN-Regular.otf",
+    "丆": "SourceHanSerifCN-Regular.otf",
+    "专": "SourceHanSerifCN-Regular.otf",
+    "东": "SourceHanSerifCN-Regular.otf",
+    "严": "SourceHanSerifCN-Regular.otf",
+    "丨": "SourceHanSerifCN-Regular.otf",
+    "串": "SourceHanSerifCN-Regular.otf",
+    "丷": "SourceHanSerifCN-Regular.otf",
+    "丿": "SourceHanSerifCN-Regular.otf",
+    "么": "SourceHanSerifCN-Regular.otf",
+    "乍": "SourceHanSerifCN-Regular.otf",
+    "乎": "SourceHanSerifCN-Regular.otf",
+    "乙": "SourceHanSerifCN-Regular.otf",
+    "乞": "SourceHanSerifCN-Regular.otf",
+    "亅": "SourceHanSerifCN-Regular.otf",
+    "予": "SourceHanSerifCN-Regular.otf",
+    "争": "SourceHanSerifCN-Regular.otf",
+    "事": "SourceHanSerifCN-Regular.otf",
+    "亍": "SourceHanSerifCN-Regular.otf",
+    "于": "SourceHanSerifCN-Regular.otf",
+    "亏": "SourceHanSerifCN-Regular.otf",
+    "云": "SourceHanSerifCN-Regular.otf",
+    "井": "SourceHanSerifCN-Regular.otf",
+    "仑": "SourceHanSerifCN-Regular.otf",
+    "付": "SourceHanSerifCN-Regular.otf",
+    "代": "SourceHanSerifCN-Regular.otf",
+    "伏": "SourceHanSerifCN-Regular.otf",
+    "作": "SourceHanSerifCN-Regular.otf",
+    "儿": "SourceHanSerifCN-Regular.otf",
+    "党": "SourceHanSerifCN-Regular.otf",
+    "兰": "SourceHanSerifCN-Regular.otf",
+    "兵": "SourceHanSerifCN-Regular.otf",
+    "冂": "SourceHanSerifCN-Regular.otf",
+    "冋": "SourceHanSerifCN-Regular.otf",
+    "再": "SourceHanSerifCN-Regular.otf",
+    "冖": "SourceHanSerifCN-Regular.otf",
+    "凶": "SourceHanSerifCN-Regular.otf",
+    "出": "SourceHanSerifCN-Regular.otf",
+    "刑": "SourceHanSerifCN-Regular.otf",
+    "列": "SourceHanSerifCN-Regular.otf",
+    "利": "SourceHanSerifCN-Regular.otf",
+    "制": "SourceHanSerifCN-Regular.otf",
+    "則": "SourceHanSerifCN-Regular.otf",
+    "剌": "SourceHanSerifCN-Regular.otf",
+    "加": "SourceHanSerifCN-Regular.otf",
+    "劦": "SourceHanSerifCN-Regular.otf",
+    "助": "SourceHanSerifCN-Regular.otf",
+    "劫": "SourceHanSerifCN-Regular.otf",
+    "劳": "SourceHanSerifCN-Regular.otf",
+    "動": "SourceHanSerifCN-Regular.otf",
+    "勞": "SourceHanSerifCN-Regular.otf",
+    "勹": "SourceHanSerifCN-Regular.otf",
+    "勾": "SourceHanSerifCN-Regular.otf",
+    "勿": "SourceHanSerifCN-Regular.otf",
+    "匊": "SourceHanSerifCN-Regular.otf",
+    "匡": "SourceHanSerifCN-Regular.otf",
+    "升": "SourceHanSerifCN-Regular.otf",
+    "卓": "SourceHanSerifCN-Regular.otf",
+    "单": "SourceHanSerifCN-Regular.otf",
+    "卖": "SourceHanSerifCN-Regular.otf",
+    "占": "SourceHanSerifCN-Regular.otf",
+    "卡": "SourceHanSerifCN-Regular.otf",
+    "卢": "SourceHanSerifCN-Regular.otf",
+    "卩": "SourceHanSerifCN-Regular.otf",
+    "卬": "SourceHanSerifCN-Regular.otf",
+    "历": "SourceHanSerifCN-Regular.otf",
+    "厓": "SourceHanSerifCN-Regular.otf",
+    "厘": "SourceHanSerifCN-Regular.otf",
+    "原": "SourceHanSerifCN-Regular.otf",
+    "厷": "SourceHanSerifCN-Regular.otf",
+    "参": "SourceHanSerifCN-Regular.otf",
+    "句": "SourceHanSerifCN-Regular.otf",
+    "另": "SourceHanSerifCN-Regular.otf",
+    "只": "SourceHanSerifCN-Regular.otf",
+    "召": "SourceHanSerifCN-Regular.otf",
+    "台": "SourceHanSerifCN-Regular.otf",
+    "右": "SourceHanSerifCN-Regular.otf",
+    "司": "SourceHanSerifCN-Regular.otf",
+    "吅": "SourceHanSerifCN-Regular.otf",
+    "吉": "SourceHanSerifCN-Regular.otf",
+    "吊": "SourceHanSerifCN-Regular.otf",
+    "名": "SourceHanSerifCN-Regular.otf",
+    "后": "SourceHanSerifCN-Regular.otf",
+    "向": "SourceHanSerifCN-Regular.otf",
+    "吕": "SourceHanSerifCN-Regular.otf",
+    "君": "SourceHanSerifCN-Regular.otf",
+    "否": "SourceHanSerifCN-Regular.otf",
+    "吾": "SourceHanSerifCN-Regular.otf",
+    "呂": "SourceHanSerifCN-Regular.otf",
+    "员": "SourceHanSerifCN-Regular.otf",
+    "呙": "SourceHanSerifCN-Regular.otf",
+    "咸": "SourceHanSerifCN-Regular.otf",
+    "品": "SourceHanSerifCN-Regular.otf",
+    "哉": "SourceHanSerifCN-Regular.otf",
+    "員": "SourceHanSerifCN-Regular.otf",
+    "問": "SourceHanSerifCN-Regular.otf",
+    "單": "SourceHanSerifCN-Regular.otf",
+    "囊": "SourceHanSerifCN-Regular.otf",
+    "囙": "SourceHanSerifCN-Regular.otf",
+    "回": "SourceHanSerifCN-Regular.otf",
+    "囟": "SourceHanSerifCN-Regular.otf",
+    "固": "SourceHanSerifCN-Regular.otf",
+    "國": "SourceHanSerifCN-Regular.otf",
+    "圣": "SourceHanSerifCN-Regular.otf",
+    "在": "SourceHanSerifCN-Regular.otf",
+    "壯": "SourceHanSerifCN-Regular.otf",
+    "壽": "SourceHanSerifCN-Regular.otf",
+    "多": "SourceHanSerifCN-Regular.otf",
+    "头": "SourceHanSerifCN-Regular.otf",
+    "奇": "SourceHanSerifCN-Regular.otf",
+    "如": "SourceHanSerifCN-Regular.otf",
+    "妟": "SourceHanSerifCN-Regular.otf",
+    "姜": "SourceHanSerifCN-Regular.otf",
+    "威": "SourceHanSerifCN-Regular.otf",
+    "嬰": "SourceHanSerifCN-Regular.otf",
+    "存": "SourceHanSerifCN-Regular.otf",
+    "孟": "SourceHanSerifCN-Regular.otf",
+    "孱": "SourceHanSerifCN-Regular.otf",
+    "宾": "SourceHanSerifCN-Regular.otf",
+    "寻": "SourceHanSerifCN-Regular.otf",
+    "封": "SourceHanSerifCN-Regular.otf",
+    "對": "SourceHanSerifCN-Regular.otf",
+    "尔": "SourceHanSerifCN-Regular.otf",
+    "尚": "SourceHanSerifCN-Regular.otf",
+    "尹": "SourceHanSerifCN-Regular.otf",
+    "局": "SourceHanSerifCN-Regular.otf",
+    "居": "SourceHanSerifCN-Regular.otf",
+    "屈": "SourceHanSerifCN-Regular.otf",
+    "屏": "SourceHanSerifCN-Regular.otf",
+    "岁": "SourceHanSerifCN-Regular.otf",
+    "岂": "SourceHanSerifCN-Regular.otf",
+    "岡": "SourceHanSerifCN-Regular.otf",
+    "岩": "SourceHanSerifCN-Regular.otf",
+    "岸": "SourceHanSerifCN-Regular.otf",
+    "巛": "SourceHanSerifCN-Regular.otf",
+    "川": "SourceHanSerifCN-Regular.otf",
+    "州": "SourceHanSerifCN-Regular.otf",
+    "巿": "SourceHanSerifCN-Regular.otf",
+    "帀": "SourceHanSerifCN-Regular.otf",
+    "布": "SourceHanSerifCN-Regular.otf",
+    "希": "SourceHanSerifCN-Regular.otf",
+    "帛": "SourceHanSerifCN-Regular.otf",
+    "師": "SourceHanSerifCN-Regular.otf",
+    "常": "SourceHanSerifCN-Regular.otf",
+    "幸": "SourceHanSerifCN-Regular.otf",
+    "开": "SourceHanSerifCN-Regular.otf",
+    "弁": "SourceHanSerifCN-Regular.otf",
+    "弄": "SourceHanSerifCN-Regular.otf",
+    "弋": "SourceHanSerifCN-Regular.otf",
+    "式": "SourceHanSerifCN-Regular.otf",
+    "引": "SourceHanSerifCN-Regular.otf",
+    "弗": "SourceHanSerifCN-Regular.otf",
+    "弟": "SourceHanSerifCN-Regular.otf",
+    "彡": "SourceHanSerifCN-Regular.otf",
+    "彭": "SourceHanSerifCN-Regular.otf",
+    "彳": "SourceHanSerifCN-Regular.otf",
+    "從": "SourceHanSerifCN-Regular.otf",
+    "必": "SourceHanSerifCN-Regular.otf",
+    "忌": "SourceHanSerifCN-Regular.otf",
+    "志": "SourceHanSerifCN-Regular.otf",
+    "忽": "SourceHanSerifCN-Regular.otf",
+    "思": "SourceHanSerifCN-Regular.otf",
+    "怱": "SourceHanSerifCN-Regular.otf",
+    "息": "SourceHanSerifCN-Regular.otf",
+    "患": "SourceHanSerifCN-Regular.otf",
+    "惠": "SourceHanSerifCN-Regular.otf",
+    "惡": "SourceHanSerifCN-Regular.otf",
+    "戉": "SourceHanSerifCN-Regular.otf",
+    "戊": "SourceHanSerifCN-Regular.otf",
+    "戋": "SourceHanSerifCN-Regular.otf",
+    "戌": "SourceHanSerifCN-Regular.otf",
+    "我": "SourceHanSerifCN-Regular.otf",
+    "戒": "SourceHanSerifCN-Regular.otf",
+    "戔": "SourceHanSerifCN-Regular.otf",
+    "折": "SourceHanSerifCN-Regular.otf",
+    "报": "SourceHanSerifCN-Regular.otf",
+    "敕": "SourceHanSerifCN-Regular.otf",
+    "斗": "SourceHanSerifCN-Regular.otf",
+    "斤": "SourceHanSerifCN-Regular.otf",
+    "斩": "SourceHanSerifCN-Regular.otf",
+    "斬": "SourceHanSerifCN-Regular.otf",
+    "斯": "SourceHanSerifCN-Regular.otf",
+    "旧": "SourceHanSerifCN-Regular.otf",
+    "早": "SourceHanSerifCN-Regular.otf",
+    "旬": "SourceHanSerifCN-Regular.otf",
+    "旱": "SourceHanSerifCN-Regular.otf",
+    "昌": "SourceHanSerifCN-Regular.otf",
+    "昏": "SourceHanSerifCN-Regular.otf",
+    "易": "SourceHanSerifCN-Regular.otf",
+    "昔": "SourceHanSerifCN-Regular.otf",
+    "昜": "SourceHanSerifCN-Regular.otf",
+    "星": "SourceHanSerifCN-Regular.otf",
+    "昬": "SourceHanSerifCN-Regular.otf",
+    "是": "SourceHanSerifCN-Regular.otf",
+    "昷": "SourceHanSerifCN-Regular.otf",
+    "晃": "SourceHanSerifCN-Regular.otf",
+    "普": "SourceHanSerifCN-Regular.otf",
+    "曲": "SourceHanSerifCN-Regular.otf",
+    "曳": "SourceHanSerifCN-Regular.otf",
+    "曹": "SourceHanSerifCN-Regular.otf",
+    "析": "SourceHanSerifCN-Regular.otf",
+    "枚": "SourceHanSerifCN-Regular.otf",
+    "欣": "SourceHanSerifCN-Regular.otf",
+    "欶": "SourceHanSerifCN-Regular.otf",
+    "武": "SourceHanSerifCN-Regular.otf",
+    "歹": "SourceHanSerifCN-Regular.otf",
+    "歺": "SourceHanSerifCN-Regular.otf",
+    "母": "SourceHanSerifCN-Regular.otf",
+    "每": "SourceHanSerifCN-Regular.otf",
+    "毕": "SourceHanSerifCN-Regular.otf",
+    "氏": "SourceHanSerifCN-Regular.otf",
+    "民": "SourceHanSerifCN-Regular.otf",
+    "氣": "SourceHanSerifCN-Regular.otf",
+    "江": "SourceHanSerifCN-Regular.otf",
+    "法": "SourceHanSerifCN-Regular.otf",
+    "灬": "SourceHanSerifCN-Regular.otf",
+    "烏": "SourceHanSerifCN-Regular.otf",
+    "焉": "SourceHanSerifCN-Regular.otf",
+    "無": "SourceHanSerifCN-Regular.otf",
+    "牟": "SourceHanSerifCN-Regular.otf",
+    "狂": "SourceHanSerifCN-Regular.otf",
+    "甹": "SourceHanSerifCN-Regular.otf",
+    "異": "SourceHanSerifCN-Regular.otf",
+    "當": "SourceHanSerifCN-Regular.otf",
+    "畺": "SourceHanSerifCN-Regular.otf",
+    "畾": "SourceHanSerifCN-Regular.otf",
+    "疌": "SourceHanSerifCN-Regular.otf",
+    "盍": "SourceHanSerifCN-Regular.otf",
+    "盾": "SourceHanSerifCN-Regular.otf",
+    "眉": "SourceHanSerifCN-Regular.otf",
+    "睪": "SourceHanSerifCN-Regular.otf",
+    "矛": "SourceHanSerifCN-Regular.otf",
+    "知": "SourceHanSerifCN-Regular.otf",
+    "磊": "SourceHanSerifCN-Regular.otf",
+    "禹": "SourceHanSerifCN-Regular.otf",
+    "禺": "SourceHanSerifCN-Regular.otf",
+    "缶": "SourceHanSerifCN-Regular.otf",
+    "罗": "SourceHanSerifCN-Regular.otf",
+    "罢": "SourceHanSerifCN-Regular.otf",
+    "義": "SourceHanSerifCN-Regular.otf",
+    "而": "SourceHanSerifCN-Regular.otf",
+    "耑": "SourceHanSerifCN-Regular.otf",
+    "肉": "SourceHanSerifCN-Regular.otf",
+    "臣": "SourceHanSerifCN-Regular.otf",
+    "芻": "SourceHanSerifCN-Regular.otf",
+    "蜀": "SourceHanSerifCN-Regular.otf",
+    "行": "SourceHanSerifCN-Regular.otf",
+    "覀": "SourceHanSerifCN-Regular.otf",
+    "貞": "SourceHanSerifCN-Regular.otf",
+    "貢": "SourceHanSerifCN-Regular.otf",
+    "責": "SourceHanSerifCN-Regular.otf",
+    "貴": "SourceHanSerifCN-Regular.otf",
+    "買": "SourceHanSerifCN-Regular.otf",
+    "賁": "SourceHanSerifCN-Regular.otf",
+    "賏": "SourceHanSerifCN-Regular.otf",
+    "質": "SourceHanSerifCN-Regular.otf",
+    "贡": "SourceHanSerifCN-Regular.otf",
+    "责": "SourceHanSerifCN-Regular.otf",
+    "贵": "SourceHanSerifCN-Regular.otf",
+    "赖": "SourceHanSerifCN-Regular.otf",
+    "赞": "SourceHanSerifCN-Regular.otf",
+    "路": "SourceHanSerifCN-Regular.otf",
+    "軍": "SourceHanSerifCN-Regular.otf",
+    "连": "SourceHanSerifCN-Regular.otf",
+    "镸": "SourceHanSerifCN-Regular.otf",
+    "間": "SourceHanSerifCN-Regular.otf",
+    "间": "SourceHanSerifCN-Regular.otf",
+    "阜": "SourceHanSerifCN-Regular.otf",
+    "阿": "SourceHanSerifCN-Regular.otf",
+    "面": "SourceHanSerifCN-Regular.otf",
+    "韦": "SourceHanSerifCN-Regular.otf",
+    "韯": "SourceHanSerifCN-Regular.otf",
+    "韱": "SourceHanSerifCN-Regular.otf",
+    "风": "SourceHanSerifCN-Regular.otf",
+    "飛": "SourceHanSerifCN-Regular.otf",
+    "飞": "SourceHanSerifCN-Regular.otf",
+    "首": "SourceHanSerifCN-Regular.otf",
+    "髟": "SourceHanSerifCN-Regular.otf",
+    "魯": "SourceHanSerifCN-Regular.otf",
+    "鹵": "SourceHanSerifCN-Regular.otf",
+    "龸": "SourceHanSerifCN-Regular.otf",
+    "𠂉": "SourceHanSerifCN-Regular.otf",
+    "𠂤": "SourceHanSerifSC-Regular.otf",
+    "𠃌": "SourceHanSerifCN-Regular.otf",
+    "𠃍": "SourceHanSerifSC-Regular.otf",
+    "𠦝": "SourceHanSerifSC-Regular.otf",
+    "𠮟": "SourceHanSerifSC-Regular.otf",
+    "𢦏": "SourceHanSerifCN-Regular.otf",
+    "𦥯": "SourceHanSerifSC-Regular.otf",
+    "𧾷": "SourceHanSerifSC-Regular.otf"
+  },
+  "inkBboxes": {
+    "⺈": [
+      6.5,
+      6.4,
+      88.4,
+      49.0
+    ],
+    "⺊": [
+      36.4,
+      4.1,
+      84.2,
+      95.8
+    ],
+    "⺝": [
+      13.3,
+      5.9,
+      68.5,
+      95.4
+    ],
+    "〢": [
+      34.6,
+      7.0,
+      69.3,
+      94.4
+    ],
+    "㝉": [
+      4.756,
+      4.1,
+      96.1,
+      88.2
+    ],
+    "㝵": [
+      4.3,
+      6.2,
+      95.8,
+      96.7
+    ],
+    "䀠": [
+      8.0,
+      5.4,
+      94.4,
+      96.0
+    ],
+    "䖵": [
+      4.7,
+      4.5,
+      96.496,
+      95.604
+    ],
+    "丁": [
+      5.2,
+      8.4,
+      95.3,
+      95.5
+    ],
+    "丂": [
+      5.9,
+      7.6,
+      96.1,
+      95.805
+    ],
+    "丅": [
+      4.2,
+      7.0,
+      95.9,
+      95.6
+    ],
+    "丆": [
+      4.4,
+      8.4,
+      95.4,
+      87.0
+    ],
+    "专": [
+      4.3,
+      3.6,
+      95.8,
+      97.168
+    ],
+    "东": [
+      3.5,
+      4.1,
+      95.2,
+      95.7
+    ],
+    "严": [
+      3.7,
+      5.1,
+      95.4,
+      96.2
+    ],
+    "丨": [
+      46.0,
+      6.1,
+      56.4,
+      95.7
+    ],
+    "串": [
+      11.6,
+      4.2,
+      92.9,
+      95.9
+    ],
+    "丷": [
+      18.0,
+      4.2,
+      84.8,
+      36.7
+    ],
+    "丿": [
+      4.0,
+      6.0,
+      42.6,
+      95.5
+    ],
+    "么": [
+      5.4,
+      3.9,
+      91.834,
+      94.825
+    ],
+    "乍": [
+      3.4,
+      3.8,
+      96.0,
+      95.8
+    ],
+    "乎": [
+      3.8,
+      3.8,
+      96.6,
+      95.9
+    ],
+    "乙": [
+      8.986,
+      10.3,
+      94.9,
+      91.0
+    ],
+    "乞": [
+      7.0,
+      3.9,
+      95.9,
+      92.6
+    ],
+    "亅": [
+      28.7,
+      6.0,
+      57.8,
+      95.7
+    ],
+    "予": [
+      4.0,
+      7.1,
+      96.5,
+      95.9
+    ],
+    "争": [
+      4.1,
+      3.9,
+      97.0,
+      95.8
+    ],
+    "事": [
+      4.4,
+      4.2,
+      96.7,
+      95.9
+    ],
+    "亍": [
+      5.2,
+      6.7,
+      95.1,
+      95.6
+    ],
+    "于": [
+      4.5,
+      6.3,
+      95.6,
+      95.8
+    ],
+    "亏": [
+      5.2,
+      6.7,
+      95.1,
+      95.506
+    ],
+    "云": [
+      4.1,
+      7.5,
+      96.2,
+      95.445
+    ],
+    "井": [
+      4.5,
+      4.6,
+      96.6,
+      96.0
+    ],
+    "仑": [
+      3.1,
+      4.2,
+      97.3,
+      92.6
+    ],
+    "付": [
+      3.3,
+      4.2,
+      96.6,
+      95.7
+    ],
+    "代": [
+      3.5,
+      4.2,
+      96.724,
+      95.8
+    ],
+    "伏": [
+      3.1,
+      4.2,
+      96.8,
+      95.8
+    ],
+    "作": [
+      3.3,
+      4.2,
+      96.7,
+      95.8
+    ],
+    "儿": [
+      3.3,
+      5.4,
+      96.2,
+      95.9
+    ],
+    "党": [
+      5.1,
+      4.1,
+      95.9,
+      96.0
+    ],
+    "兰": [
+      4.2,
+      4.1,
+      95.8,
+      89.0
+    ],
+    "兵": [
+      4.3,
+      4.1,
+      96.0,
+      95.889
+    ],
+    "冂": [
+      11.4,
+      8.7,
+      92.9,
+      95.7
+    ],
+    "冋": [
+      11.2,
+      7.8,
+      93.3,
+      95.8
+    ],
+    "再": [
+      3.6,
+      6.3,
+      96.9,
+      95.8
+    ],
+    "冖": [
+      4.098,
+      27.8,
+      96.2,
+      53.2
+    ],
+    "凶": [
+      6.1,
+      6.5,
+      93.7,
+      95.6
+    ],
+    "出": [
+      8.8,
+      4.7,
+      91.9,
+      94.9
+    ],
+    "刑": [
+      3.5,
+      6.0,
+      94.6,
+      95.7
+    ],
+    "列": [
+      3.1,
+      6.4,
+      94.0,
+      96.0
+    ],
+    "利": [
+      2.8,
+      4.2,
+      94.7,
+      95.7
+    ],
+    "制": [
+      3.3,
+      4.6,
+      94.8,
+      95.8
+    ],
+    "則": [
+      3.2,
+      6.0,
+      94.7,
+      95.7
+    ],
+    "剌": [
+      2.6,
+      3.9,
+      94.8,
+      95.9
+    ],
+    "加": [
+      2.7,
+      4.5,
+      95.3,
+      95.6
+    ],
+    "劦": [
+      3.8,
+      4.3,
+      95.9,
+      95.8
+    ],
+    "助": [
+      2.8,
+      5.5,
+      95.8,
+      95.7
+    ],
+    "劫": [
+      3.4,
+      4.2,
+      95.7,
+      95.7
+    ],
+    "劳": [
+      4.3,
+      4.0,
+      95.7,
+      95.9
+    ],
+    "動": [
+      4.1,
+      4.0,
+      96.7,
+      96.2
+    ],
+    "勞": [
+      5.522,
+      4.2,
+      94.1,
+      95.8
+    ],
+    "勹": [
+      3.8,
+      4.2,
+      94.4,
+      95.504
+    ],
+    "勾": [
+      5.3,
+      4.1,
+      94.6,
+      95.8
+    ],
+    "勿": [
+      3.8,
+      4.0,
+      95.6,
+      95.8
+    ],
+    "匊": [
+      3.5,
+      3.5,
+      94.1,
+      95.6
+    ],
+    "匡": [
+      7.5,
+      5.2,
+      94.8,
+      93.4
+    ],
+    "升": [
+      4.1,
+      5.0,
+      96.3,
+      95.8
+    ],
+    "卓": [
+      4.2,
+      4.2,
+      95.7,
+      95.8
+    ],
+    "单": [
+      3.6,
+      4.2,
+      96.4,
+      96.0
+    ],
+    "卖": [
+      3.9,
+      4.0,
+      96.6,
+      96.0
+    ],
+    "占": [
+      17.4,
+      4.2,
+      93.8,
+      95.6
+    ],
+    "卡": [
+      4.2,
+      4.2,
+      96.2,
+      95.8
+    ],
+    "卢": [
+      3.1,
+      3.9,
+      93.9,
+      96.2
+    ],
+    "卩": [
+      46.6,
+      6.1,
+      91.3,
+      95.7
+    ],
+    "卬": [
+      9.8,
+      5.0,
+      94.6,
+      95.7
+    ],
+    "历": [
+      2.9,
+      6.9,
+      95.3,
+      95.7
+    ],
+    "厓": [
+      3.9,
+      7.2,
+      95.9,
+      95.8
+    ],
+    "厘": [
+      2.5,
+      4.5,
+      96.9,
+      95.5
+    ],
+    "原": [
+      3.4,
+      5.0,
+      95.9,
+      96.0
+    ],
+    "厷": [
+      4.1,
+      4.3,
+      93.6,
+      94.868
+    ],
+    "参": [
+      3.2,
+      4.2,
+      97.1,
+      95.9
+    ],
+    "句": [
+      4.0,
+      3.4,
+      94.7,
+      95.804
+    ],
+    "另": [
+      4.9,
+      5.3,
+      89.7,
+      95.9
+    ],
+    "只": [
+      3.4,
+      8.7,
+      92.763,
+      95.7
+    ],
+    "召": [
+      4.7,
+      7.9,
+      89.4,
+      95.8
+    ],
+    "台": [
+      10.2,
+      4.1,
+      91.184,
+      95.6
+    ],
+    "右": [
+      3.8,
+      4.0,
+      96.2,
+      95.7
+    ],
+    "司": [
+      6.3,
+      5.8,
+      91.6,
+      95.7
+    ],
+    "吅": [
+      9.9,
+      12.2,
+      93.4,
+      89.7
+    ],
+    "吉": [
+      5.5,
+      4.1,
+      95.3,
+      95.7
+    ],
+    "吊": [
+      14.1,
+      5.4,
+      90.8,
+      95.5
+    ],
+    "名": [
+      3.8,
+      4.2,
+      92.0,
+      96.0
+    ],
+    "后": [
+      3.8,
+      4.1,
+      96.0,
+      96.0
+    ],
+    "向": [
+      10.2,
+      4.2,
+      94.4,
+      95.7
+    ],
+    "吕": [
+      15.5,
+      7.1,
+      88.3,
+      95.7
+    ],
+    "君": [
+      4.2,
+      6.4,
+      95.6,
+      95.9
+    ],
+    "否": [
+      3.3,
+      5.3,
+      94.093,
+      95.5
+    ],
+    "吾": [
+      4.5,
+      4.5,
+      96.2,
+      96.0
+    ],
+    "呂": [
+      14.7,
+      7.4,
+      91.0,
+      95.8
+    ],
+    "员": [
+      5.9,
+      6.5,
+      93.809,
+      95.932
+    ],
+    "呙": [
+      12.3,
+      4.9,
+      91.6,
+      95.9
+    ],
+    "咸": [
+      4.2,
+      4.5,
+      96.25,
+      95.9
+    ],
+    "品": [
+      9.5,
+      6.0,
+      95.2,
+      95.5
+    ],
+    "哉": [
+      4.2,
+      4.1,
+      95.885,
+      95.9
+    ],
+    "員": [
+      5.4,
+      5.2,
+      92.055,
+      95.949
+    ],
+    "問": [
+      9.7,
+      6.3,
+      94.6,
+      95.7
+    ],
+    "單": [
+      3.7,
+      5.2,
+      96.7,
+      95.8
+    ],
+    "囊": [
+      3.8,
+      4.1,
+      97.2,
+      96.7
+    ],
+    "囙": [
+      10.8,
+      7.2,
+      93.4,
+      95.8
+    ],
+    "回": [
+      10.9,
+      6.7,
+      92.8,
+      95.3
+    ],
+    "囟": [
+      12.5,
+      3.8,
+      92.5,
+      96.0
+    ],
+    "固": [
+      10.3,
+      6.3,
+      94.1,
+      95.5
+    ],
+    "國": [
+      9.8,
+      5.8,
+      94.6,
+      95.9
+    ],
+    "圣": [
+      4.0,
+      7.8,
+      96.1,
+      90.9
+    ],
+    "在": [
+      3.5,
+      4.0,
+      95.7,
+      95.7
+    ],
+    "壯": [
+      3.9,
+      4.3,
+      97.6,
+      96.0
+    ],
+    "壽": [
+      5.0,
+      3.9,
+      96.3,
+      96.0
+    ],
+    "多": [
+      6.4,
+      4.6,
+      95.3,
+      95.7
+    ],
+    "头": [
+      4.8,
+      4.2,
+      95.9,
+      95.6
+    ],
+    "奇": [
+      4.3,
+      4.2,
+      95.8,
+      95.7
+    ],
+    "如": [
+      3.2,
+      4.1,
+      92.9,
+      95.6
+    ],
+    "妟": [
+      4.1,
+      5.7,
+      96.0,
+      96.3
+    ],
+    "姜": [
+      4.4,
+      4.0,
+      95.8,
+      96.0
+    ],
+    "威": [
+      3.9,
+      4.4,
+      96.305,
+      95.941
+    ],
+    "嬰": [
+      4.3,
+      6.1,
+      96.4,
+      95.935
+    ],
+    "存": [
+      4.4,
+      4.0,
+      94.2,
+      95.8
+    ],
+    "孟": [
+      4.4,
+      6.0,
+      96.0,
+      93.2
+    ],
+    "孱": [
+      3.1,
+      5.7,
+      97.0,
+      95.8
+    ],
+    "宾": [
+      5.1,
+      3.2,
+      96.0,
+      95.8
+    ],
+    "寻": [
+      4.9,
+      6.4,
+      97.5,
+      95.7
+    ],
+    "封": [
+      3.6,
+      5.2,
+      97.3,
+      95.8
+    ],
+    "對": [
+      4.0,
+      4.3,
+      97.8,
+      95.8
+    ],
+    "尔": [
+      3.7,
+      3.5,
+      95.0,
+      95.6
+    ],
+    "尚": [
+      10.8,
+      3.8,
+      93.6,
+      96.0
+    ],
+    "尹": [
+      4.4,
+      7.9,
+      97.0,
+      95.3
+    ],
+    "局": [
+      4.1,
+      7.1,
+      93.3,
+      95.8
+    ],
+    "居": [
+      4.1,
+      6.0,
+      95.5,
+      96.1
+    ],
+    "屈": [
+      3.2,
+      6.0,
+      91.9,
+      95.6
+    ],
+    "屏": [
+      3.3,
+      6.1,
+      96.0,
+      95.9
+    ],
+    "岁": [
+      4.4,
+      4.2,
+      88.9,
+      96.3
+    ],
+    "岂": [
+      11.6,
+      4.2,
+      92.0,
+      93.0
+    ],
+    "岡": [
+      11.7,
+      5.9,
+      92.1,
+      95.9
+    ],
+    "岩": [
+      3.6,
+      4.2,
+      96.1,
+      96.4
+    ],
+    "岸": [
+      4.0,
+      4.2,
+      94.7,
+      95.9
+    ],
+    "巛": [
+      10.6,
+      8.9,
+      93.2,
+      92.827
+    ],
+    "川": [
+      3.9,
+      8.8,
+      89.5,
+      95.8
+    ],
+    "州": [
+      4.2,
+      7.5,
+      91.2,
+      95.7
+    ],
+    "巿": [
+      4.1,
+      4.1,
+      96.0,
+      95.8
+    ],
+    "帀": [
+      4.8,
+      4.2,
+      95.3,
+      95.8
+    ],
+    "布": [
+      3.5,
+      3.7,
+      95.5,
+      95.8
+    ],
+    "希": [
+      3.9,
+      3.8,
+      96.0,
+      95.8
+    ],
+    "帛": [
+      14.6,
+      4.0,
+      89.6,
+      95.6
+    ],
+    "師": [
+      7.9,
+      4.2,
+      96.1,
+      95.7
+    ],
+    "常": [
+      5.457,
+      4.3,
+      95.9,
+      95.6
+    ],
+    "幸": [
+      3.9,
+      4.2,
+      96.2,
+      95.8
+    ],
+    "开": [
+      3.8,
+      6.8,
+      97.2,
+      95.5
+    ],
+    "弁": [
+      4.7,
+      3.9,
+      95.4,
+      96.3
+    ],
+    "弄": [
+      3.8,
+      4.7,
+      96.2,
+      95.7
+    ],
+    "弋": [
+      4.4,
+      4.6,
+      96.003,
+      95.92
+    ],
+    "式": [
+      4.9,
+      4.5,
+      95.5,
+      95.157
+    ],
+    "引": [
+      7.3,
+      5.2,
+      88.3,
+      96.1
+    ],
+    "弗": [
+      7.8,
+      4.3,
+      94.6,
+      95.9
+    ],
+    "弟": [
+      4.6,
+      3.8,
+      92.7,
+      95.7
+    ],
+    "彡": [
+      14.4,
+      5.1,
+      90.2,
+      95.1
+    ],
+    "彭": [
+      4.6,
+      4.2,
+      96.5,
+      96.0
+    ],
+    "彳": [
+      14.5,
+      3.5,
+      80.1,
+      95.8
+    ],
+    "從": [
+      3.3,
+      4.2,
+      97.7,
+      95.7
+    ],
+    "必": [
+      4.5,
+      6.4,
+      95.141,
+      93.4
+    ],
+    "忌": [
+      4.041,
+      5.7,
+      95.155,
+      92.2
+    ],
+    "志": [
+      5.382,
+      4.0,
+      94.9,
+      92.2
+    ],
+    "忽": [
+      4.855,
+      3.9,
+      95.366,
+      92.5
+    ],
+    "思": [
+      4.514,
+      6.4,
+      95.326,
+      92.8
+    ],
+    "怱": [
+      4.849,
+      3.6,
+      95.141,
+      93.4
+    ],
+    "息": [
+      5.295,
+      3.5,
+      94.901,
+      92.8
+    ],
+    "患": [
+      6.335,
+      3.7,
+      94.128,
+      92.4
+    ],
+    "惠": [
+      4.461,
+      3.6,
+      95.055,
+      92.4
+    ],
+    "惡": [
+      4.6,
+      5.9,
+      94.9,
+      93.3
+    ],
+    "戉": [
+      9.0,
+      4.1,
+      96.66,
+      95.849
+    ],
+    "戊": [
+      4.5,
+      4.4,
+      96.272,
+      95.832
+    ],
+    "戋": [
+      4.6,
+      4.1,
+      96.311,
+      95.969
+    ],
+    "戌": [
+      4.4,
+      4.3,
+      96.44,
+      95.879
+    ],
+    "我": [
+      4.1,
+      5.1,
+      96.102,
+      95.8
+    ],
+    "戒": [
+      4.3,
+      4.4,
+      96.127,
+      95.466
+    ],
+    "戔": [
+      5.6,
+      4.3,
+      95.774,
+      95.9
+    ],
+    "折": [
+      2.7,
+      4.2,
+      96.6,
+      95.8
+    ],
+    "报": [
+      3.3,
+      4.1,
+      94.9,
+      96.2
+    ],
+    "敕": [
+      3.3,
+      3.9,
+      98.2,
+      95.9
+    ],
+    "斗": [
+      4.9,
+      4.2,
+      95.9,
+      95.9
+    ],
+    "斤": [
+      5.1,
+      4.0,
+      95.6,
+      95.7
+    ],
+    "斩": [
+      3.8,
+      4.0,
+      95.5,
+      96.3
+    ],
+    "斬": [
+      4.0,
+      4.2,
+      96.4,
+      95.7
+    ],
+    "斯": [
+      3.1,
+      4.2,
+      97.2,
+      95.9
+    ],
+    "旧": [
+      12.9,
+      8.2,
+      93.6,
+      94.7
+    ],
+    "早": [
+      4.0,
+      7.5,
+      96.4,
+      95.8
+    ],
+    "旬": [
+      4.5,
+      3.7,
+      94.8,
+      95.8
+    ],
+    "旱": [
+      5.3,
+      6.3,
+      95.1,
+      95.7
+    ],
+    "昌": [
+      14.4,
+      6.7,
+      91.2,
+      95.7
+    ],
+    "昏": [
+      16.1,
+      4.0,
+      95.867,
+      95.8
+    ],
+    "易": [
+      5.2,
+      6.2,
+      92.1,
+      96.3
+    ],
+    "昔": [
+      4.8,
+      4.3,
+      95.7,
+      95.8
+    ],
+    "昜": [
+      5.1,
+      5.7,
+      95.3,
+      95.9
+    ],
+    "星": [
+      4.5,
+      6.1,
+      95.7,
+      93.1
+    ],
+    "昬": [
+      11.7,
+      4.6,
+      94.913,
+      95.8
+    ],
+    "是": [
+      3.7,
+      5.6,
+      96.4,
+      95.8
+    ],
+    "昷": [
+      4.4,
+      6.6,
+      96.1,
+      93.3
+    ],
+    "晃": [
+      4.8,
+      5.4,
+      95.2,
+      95.7
+    ],
+    "普": [
+      4.4,
+      3.9,
+      95.5,
+      95.6
+    ],
+    "曲": [
+      10.5,
+      5.1,
+      92.9,
+      95.6
+    ],
+    "曳": [
+      6.0,
+      4.3,
+      95.644,
+      95.58
+    ],
+    "曹": [
+      6.5,
+      4.2,
+      94.2,
+      95.9
+    ],
+    "析": [
+      3.6,
+      4.1,
+      96.2,
+      95.9
+    ],
+    "枚": [
+      3.2,
+      4.2,
+      96.9,
+      96.0
+    ],
+    "欣": [
+      2.6,
+      4.1,
+      97.2,
+      95.9
+    ],
+    "欶": [
+      4.4,
+      3.9,
+      96.8,
+      96.0
+    ],
+    "武": [
+      4.4,
+      4.5,
+      96.019,
+      95.626
+    ],
+    "歹": [
+      6.6,
+      6.2,
+      94.4,
+      96.0
+    ],
+    "歺": [
+      7.5,
+      5.1,
+      93.4,
+      95.7
+    ],
+    "母": [
+      2.9,
+      7.0,
+      97.1,
+      95.7
+    ],
+    "每": [
+      4.2,
+      3.7,
+      95.7,
+      95.8
+    ],
+    "毕": [
+      5.0,
+      4.3,
+      95.2,
+      95.8
+    ],
+    "氏": [
+      14.2,
+      4.6,
+      97.174,
+      95.781
+    ],
+    "民": [
+      10.9,
+      6.3,
+      94.342,
+      95.8
+    ],
+    "氣": [
+      4.8,
+      3.9,
+      96.5,
+      95.7
+    ],
+    "江": [
+      3.1,
+      5.8,
+      98.0,
+      95.5
+    ],
+    "法": [
+      4.3,
+      4.3,
+      97.2,
+      95.8
+    ],
+    "灬": [
+      5.098,
+      66.2,
+      94.344,
+      95.836
+    ],
+    "烏": [
+      4.462,
+      3.6,
+      96.1,
+      95.806
+    ],
+    "焉": [
+      4.722,
+      4.2,
+      95.3,
+      95.9
+    ],
+    "無": [
+      3.9,
+      3.9,
+      96.4,
+      95.64
+    ],
+    "牟": [
+      4.3,
+      3.8,
+      95.9,
+      96.0
+    ],
+    "狂": [
+      2.7,
+      4.4,
+      97.1,
+      95.8
+    ],
+    "甹": [
+      4.4,
+      4.1,
+      95.8,
+      95.8
+    ],
+    "異": [
+      4.2,
+      6.3,
+      95.9,
+      95.7
+    ],
+    "當": [
+      5.262,
+      4.1,
+      95.9,
+      95.6
+    ],
+    "畺": [
+      3.8,
+      5.0,
+      96.3,
+      93.2
+    ],
+    "畾": [
+      8.9,
+      4.9,
+      95.4,
+      95.5
+    ],
+    "疌": [
+      3.9,
+      4.3,
+      97.1,
+      95.7
+    ],
+    "盍": [
+      4.6,
+      3.9,
+      95.8,
+      91.8
+    ],
+    "盾": [
+      4.0,
+      4.1,
+      95.3,
+      95.8
+    ],
+    "眉": [
+      4.2,
+      6.9,
+      89.5,
+      95.6
+    ],
+    "睪": [
+      6.3,
+      5.6,
+      94.1,
+      95.7
+    ],
+    "矛": [
+      4.0,
+      6.3,
+      96.2,
+      95.8
+    ],
+    "知": [
+      4.1,
+      4.4,
+      95.3,
+      95.6
+    ],
+    "磊": [
+      3.6,
+      4.7,
+      95.9,
+      95.7
+    ],
+    "禹": [
+      10.4,
+      4.7,
+      92.3,
+      95.7
+    ],
+    "禺": [
+      11.5,
+      5.7,
+      92.8,
+      95.8
+    ],
+    "缶": [
+      4.3,
+      4.0,
+      95.9,
+      95.8
+    ],
+    "罗": [
+      3.7,
+      5.5,
+      91.1,
+      95.8
+    ],
+    "罢": [
+      4.8,
+      6.9,
+      95.6,
+      95.627
+    ],
+    "義": [
+      3.8,
+      3.9,
+      96.263,
+      95.8
+    ],
+    "而": [
+      4.4,
+      8.2,
+      95.7,
+      95.8
+    ],
+    "耑": [
+      5.0,
+      4.2,
+      95.4,
+      95.6
+    ],
+    "肉": [
+      11.2,
+      4.7,
+      93.8,
+      95.6
+    ],
+    "臣": [
+      11.0,
+      5.5,
+      95.7,
+      92.6
+    ],
+    "芻": [
+      4.5,
+      3.8,
+      94.3,
+      95.6
+    ],
+    "蜀": [
+      4.7,
+      4.5,
+      94.0,
+      95.9
+    ],
+    "行": [
+      3.0,
+      4.4,
+      96.9,
+      95.8
+    ],
+    "覀": [
+      5.0,
+      4.6,
+      95.3,
+      52.4
+    ],
+    "貞": [
+      4.7,
+      4.2,
+      92.4,
+      95.8
+    ],
+    "貢": [
+      4.9,
+      4.8,
+      93.9,
+      95.734
+    ],
+    "責": [
+      5.8,
+      4.2,
+      94.0,
+      95.708
+    ],
+    "貴": [
+      4.3,
+      4.2,
+      95.9,
+      95.7
+    ],
+    "買": [
+      6.2,
+      6.1,
+      91.342,
+      95.654
+    ],
+    "賁": [
+      4.5,
+      4.2,
+      95.8,
+      95.8
+    ],
+    "賏": [
+      3.7,
+      6.1,
+      93.435,
+      96.2
+    ],
+    "質": [
+      4.8,
+      4.2,
+      94.8,
+      95.604
+    ],
+    "贡": [
+      5.2,
+      5.8,
+      95.3,
+      96.0
+    ],
+    "责": [
+      4.6,
+      4.2,
+      95.9,
+      96.6
+    ],
+    "贵": [
+      4.1,
+      4.0,
+      95.9,
+      95.803
+    ],
+    "赖": [
+      2.9,
+      4.2,
+      95.697,
+      95.9
+    ],
+    "赞": [
+      4.7,
+      3.8,
+      96.2,
+      96.5
+    ],
+    "路": [
+      2.8,
+      4.0,
+      97.2,
+      95.7
+    ],
+    "軍": [
+      4.7,
+      6.2,
+      95.7,
+      95.7
+    ],
+    "连": [
+      3.5,
+      4.9,
+      96.5,
+      96.1
+    ],
+    "镸": [
+      8.1,
+      7.4,
+      90.3,
+      93.149
+    ],
+    "間": [
+      9.9,
+      6.5,
+      94.4,
+      95.8
+    ],
+    "间": [
+      11.4,
+      3.5,
+      93.0,
+      95.8
+    ],
+    "阜": [
+      4.6,
+      4.2,
+      96.2,
+      95.7
+    ],
+    "阿": [
+      9.0,
+      5.8,
+      96.9,
+      95.9
+    ],
+    "面": [
+      4.7,
+      5.7,
+      96.0,
+      95.5
+    ],
+    "韦": [
+      6.4,
+      4.2,
+      93.5,
+      96.0
+    ],
+    "韯": [
+      4.4,
+      4.2,
+      95.859,
+      95.928
+    ],
+    "韱": [
+      5.1,
+      4.2,
+      96.4,
+      96.026
+    ],
+    "风": [
+      3.7,
+      5.8,
+      96.667,
+      96.2
+    ],
+    "飛": [
+      4.0,
+      6.8,
+      96.193,
+      95.8
+    ],
+    "飞": [
+      6.5,
+      7.4,
+      97.266,
+      95.266
+    ],
+    "首": [
+      4.2,
+      4.2,
+      95.5,
+      95.5
+    ],
+    "髟": [
+      3.9,
+      6.2,
+      96.6,
+      95.5
+    ],
+    "魯": [
+      4.0,
+      3.9,
+      94.181,
+      95.8
+    ],
+    "鹵": [
+      13.8,
+      4.3,
+      91.8,
+      95.7
+    ],
+    "龸": [
+      5.434,
+      4.1,
+      95.9,
+      42.958
+    ],
+    "𠂉": [
+      4.2,
+      23.8,
+      94.4,
+      68.8
+    ],
+    "𠂤": [
+      19.9,
+      4.2,
+      87.5,
+      95.7
+    ],
+    "𠃌": [
+      12.9,
+      15.5,
+      93.5,
+      95.1
+    ],
+    "𠃍": [
+      18.1,
+      18.6,
+      83.0,
+      74.9
+    ],
+    "𠦝": [
+      24.3,
+      4.1,
+      77.6,
+      95.9
+    ],
+    "𠮟": [
+      8.2,
+      5.4,
+      97.3,
+      91.806
+    ],
+    "𢦏": [
+      4.3,
+      4.3,
+      96.227,
+      95.86
+    ],
+    "𦥯": [
+      3.833,
+      22.7,
+      96.4,
+      78.973
+    ],
+    "𧾷": [
+      3.8,
+      6.8,
+      57.1,
+      95.5
+    ]
+  },
+  "coverage": {
+    "distinctLeafCharacters": 3094,
+    "leafOccurrences": 23096,
+    "coveredOccurrences": 17335,
+    "coveredRatio": 0.7506,
+    "note": "Coverage is over distinct leaf occurrences in the bundled 11,337-row IDS subset; it is not a whole-Unicode claim."
+  },
+  "mask": "100x100 nonzero winding at cell centers; curves subdivided 16 times",
+  "note": "Existing Noto entries are byte-preserved; added entries come from Source Han Serif according to characterSource."
+}

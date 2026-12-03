@@ -3,8 +3,36 @@
   "license": "OFL-1.1",
   "fontSha256": "5d9c31a059600193c9d7968a998bde886ccdc77e934006ad243b41794c496a7d",
   "source": "https://github.com/notofonts/noto-cjk",
-  "count": 179,
-  "assetsSha256": "de10eecc25e4600ceafaac2a1004236af61ec4e731346f9d76592ca3efe09f1c",
+  "count": 479,
+  "assetsSha256": "da1c81131dd81dacd50ee605d18f5b8e09b72b53458b2bf3b742245dfa4d72c9",
   "mask": "100x100 nonzero winding at cell centers; curves subdivided 16 times",
-  "referenceContoursUsed": false
+  "referenceContoursUsed": false,
+  "fonts": [
+    {
+      "family": "Source Han Serif CN",
+      "subfamily": "Regular",
+      "version": "Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590",
+      "postscriptName": "SourceHanSerifCN-Regular",
+      "source": "https://github.com/adobe-fonts/source-han-serif",
+      "license": "SIL Open Font License 1.1",
+      "fontSha256": "8c475e5cad6e836ddead05e73da7c184b0e11f13ddeef679348e784875426030",
+      "fileName": "SourceHanSerifCN-Regular.otf",
+      "copyright": "Copyright © 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'."
+    },
+    {
+      "family": "Source Han Serif SC",
+      "subfamily": "Regular",
+      "version": "Version 2.001;hotconv 1.1.0;makeotfexe 2.6.0",
+      "postscriptName": "SourceHanSerifSC-Regular",
+      "source": "https://github.com/adobe-fonts/source-han-serif",
+      "license": "SIL Open Font License 1.1",
+      "fontSha256": "9207aaa7dbfbb7e32e78ec45e4614ae19a43811f19601a7d64764d3e5bc5fccc",
+      "fileName": "SourceHanSerifSC-Regular.otf",
+      "copyright": "© 2017-2022 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'."
+    }
+  ],
+  "mixedFonts": true,
+  "mixedFontsBoundary": "Existing entries remain Noto Serif CJK SC; added entries are Source Han Serif (CN primary, SC secondary for glyphs absent from CN). Both are OFL-1.1.",
+  "generatedAssetsReport": "generated-assets-report.json",
+  "generationScript": "scripts/build_optical_assets.py"
 }

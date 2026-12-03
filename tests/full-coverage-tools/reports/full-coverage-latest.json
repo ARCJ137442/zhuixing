@@ -12,38 +12,38 @@
       "sha256": "79a6c710013cc86617d5db65871f59b2d67dee72415d380a2cc7145a51450fe4"
     },
     "recursiveRows": {
-      "count": 11336,
-      "sha256": "4f78cd4061b8ced0b752bd1c8650a2df1c000cdbffc7ac7c0271439840b8f732"
+      "count": 11338,
+      "sha256": "79756aa8115c7b721254575c0973feabf7180270078ebe424c9ece5a728102e7"
     },
     "appHtml": {
-      "bytes": 1412210,
-      "sha256": "30fc6a16c97aa0f8627b1be728fc4e20213901e96d2888b59b7833a99a9ef6f2"
+      "bytes": 2336830,
+      "sha256": "9fe9058dbb077834e4929827c0b9b62ca0a6ef7bf285481aaf98f27abe6fed7d"
     }
   },
   "coverage": {
     "core": {
       "expected": 20992,
-      "uniqueDirect": 2065,
+      "uniqueDirect": 2067,
       "ambiguous": 60,
-      "missingOrUnresolved": 18867,
-      "fallbackCorrect": 2125,
-      "joinCorrect": 2065,
+      "missingOrUnresolved": 18865,
+      "fallbackCorrect": 2127,
+      "joinCorrect": 2067,
       "ambiguousJoinCorrect": 60,
-      "reverseSplitCorrect": 2065,
+      "reverseSplitCorrect": 2067,
       "ambiguousSplitSafe": 60,
-      "directLookupCorrect": 2125
+      "directLookupCorrect": 2127
     },
     "common3500": {
       "expected": 3500,
-      "uniqueDirect": 412,
+      "uniqueDirect": 413,
       "ambiguous": 17,
-      "missingOrUnresolved": 3071,
-      "fallbackCorrect": 429,
-      "joinCorrect": 429,
+      "missingOrUnresolved": 3070,
+      "fallbackCorrect": 430,
+      "joinCorrect": 430,
       "ambiguousJoinCorrect": 17,
-      "reverseSplitCorrect": 412,
+      "reverseSplitCorrect": 413,
       "ambiguousSplitSafe": 17,
-      "directLookupCorrect": 429
+      "directLookupCorrect": 430
     }
   },
   "integrity": {
@@ -55,17 +55,17 @@
     "badAmbiguousSplit": 0,
     "shanFallback": "衫",
     "shanSplit": "⿰衤彡",
-    "uniqueExactIdsJoinRecords": 11334,
+    "uniqueExactIdsJoinRecords": 11336,
     "priorCasesCompared": 20992,
     "noDegradation": true,
     "regressions": []
   },
   "browserSmoke": {
-    "status": "representative-ui-pass",
-    "sourceMatchesCurrent": true,
-    "scope": "Current 0.4.0 page reloaded from the user-run local HTTP server after canonical-LF embedded Markdown normalization. Exact current bytes were verified; desktop/mobile layout, all 17 IDC menu/editor SVGs, hidden empty notice, and zero browser console errors were checked. Prior interaction evidence remains identified by its prior source hash; shortcut/selection handlers are unchanged.",
+    "status": "stale-or-invalid",
+    "sourceMatchesCurrent": false,
+    "scope": null,
     "engineVersion": null,
-    "report": "browser-review-latest.json"
+    "report": null
   },
   "additionalStages": {
     "fontCmap": "not-run",

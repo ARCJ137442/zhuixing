@@ -1,9 +1,23 @@
 {
-  "engineVersion": "0.2.0",
-  "engineName": "optical-experimental",
-  "bundleSha256": "a3d40a7c39de93c4ebd200f2e9ccc0ba57ba741f4628b430145d0a3bd2902b2a",
-  "bundleBytes": 464799,
-  "assetsSha256": "de10eecc25e4600ceafaac2a1004236af61ec4e731346f9d76592ca3efe09f1c",
+  "engineVersion": "0.3.1",
+  "engineName": "optical-fit-experimental",
+  "bundleSha256": "8e71c8bb932c9c25f8fecafe9016b1f7e8dd61b190d7f7aeea84621edbce38bc",
+  "bundleBytes": 1366137,
+  "assetsSha256": "da1c81131dd81dacd50ee605d18f5b8e09b72b53458b2bf3b742245dfa4d72c9",
+  "assetCount": 479,
+  "fonts": [
+    {
+      "postscriptName": "SourceHanSerifCN-Regular",
+      "fontSha256": "8c475e5cad6e836ddead05e73da7c184b0e11f13ddeef679348e784875426030",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "postscriptName": "SourceHanSerifSC-Regular",
+      "fontSha256": "9207aaa7dbfbb7e32e78ec45e4614ae19a43811f19601a7d64764d3e5bc5fccc",
+      "license": "SIL Open Font License 1.1"
+    }
+  ],
+  "mixedFonts": true,
   "api": "OpticalGlyph.render / eligibility / capabilities",
   "network": false,
   "nodeRuntimeDependencies": false,
