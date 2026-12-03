@@ -1,11 +1,11 @@
 {
-  "recordedAt": "2026-10-20T05:57:30.752Z",
-  "reason": "Reviewed 0.3.0 Unicode identity expansion with provenance and licenses; historical host-v020 remains unchanged and explicitly historical",
+  "recordedAt": "2026-12-02T04:36:54.553Z",
+  "reason": "Reviewed component-fit vector composition with mixed Noto/Source Han OFL assets, directional stroke compensation, radical-supplement parsing and updated adapter/engine tests",
   "files": {
     "tests/engine/fixtures/frozen-v014.html": "c03a70159584556c6ec3f6dfd5629d4f3c2104238297e1c497ca191a57454abd",
-    "app/optical-engine-source/optical.cjs": "f80175975911c263d77726a3f4d8ea0aa083a316f4f2bf7fc9856e3612d6fa96",
-    "app/optical-engine-source/assets.json": "de10eecc25e4600ceafaac2a1004236af61ec4e731346f9d76592ca3efe09f1c",
-    "app/optical-engine-source/provenance.json": "5f9a92196f5f5cca556325c1fdc516bab9a50138517e308fd9ed842d1ddc37bf",
+    "app/optical-engine-source/optical.cjs": "fc49283330d1d2417cdcc5af7fc3babf0287de789731fc7ad7ed215e5bd879c6",
+    "app/optical-engine-source/assets.json": "da1c81131dd81dacd50ee605d18f5b8e09b72b53458b2bf3b742245dfa4d72c9",
+    "app/optical-engine-source/provenance.json": "2a74d09d1939964a636526888cef428d369edf928763772ded5f0fbd4dffbbf9",
     "app/optical-engine-source/unicode-matches.provenance.json": "1e2166cf99139320b5acefdf5854d9aab436a1cec0ff0aa53a6655b2d48c818e",
     "app/optical-engine-source/browser/browser-adapter.js": "fdcb853adcc619187ac9ba874151cfa0b4c113528f0aeeb280d6c0691ff9e6be",
     "app/settings-module.js": "3975eb9fd57e7e12ae5518e9f93bf563e6797df6ddb80375ce8cfc48c3e890e1",

@@ -1,7 +1,9 @@
 {
-  "engine": "0.2.0",
+  "engine": "0.3.1",
+  "engineName": "optical-fit-experimental",
+  "date": "2026-12-02",
   "fixtureCount": 13,
-  "caveat": "Occupancy non-regression check, not a subjective quality score or exact painted-bbox proof.",
+  "caveat": "Occupancy non-regression check, not a subjective quality score or exact painted-bbox proof. Component-fit layout keeps full cross-axis occupancy; the equal-box control remains available.",
   "cases": [
     {
       "sourceIDS": "⿱人中",
@@ -16,13 +18,13 @@
         100
       ],
       "bbox": [
-        9.47229,
         7,
-        90.52771,
+        7,
+        93,
         93
       ],
       "qualityGuard": null,
-      "svgSha256": "c40b3975ecdc2b858b3371a35c6bf65f468d2abf9d1b6b8b88fe6e3e9987a051"
+      "svgSha256": "636613bdea739f70d50ee0e76851ea94993c2ff064eeb5a198d88593e2b7760d"
     },
     {
       "sourceIDS": "⿰亻二",
@@ -37,9 +39,9 @@
         100
       ],
       "bbox": [
-        9.97849,
         7,
-        90.02151,
+        7,
+        93,
         93
       ],
       "qualityGuard": {
@@ -47,9 +49,9 @@
         "applied": false,
         "axis": "y",
         "candidateBBox": [
-          9.97849,
           7,
-          90.02151,
+          7,
+          93,
           93
         ],
         "controlBBox": [
@@ -66,7 +68,7 @@
         "absoluteLossThreshold": 5,
         "reason": "no-material-loss"
       },
-      "svgSha256": "9ba7c12a9ded26ce587118eada3a64e2f57df83956894ec802b8bcd1a756d969"
+      "svgSha256": "47aaa8b5ea2e12eeea4e7c8517b047e60464109a831655aebb5062949b9c9e8e"
     },
     {
       "sourceIDS": "⿰日月",
@@ -82,9 +84,9 @@
       ],
       "bbox": [
         7,
-        10.47943,
+        7,
         93,
-        89.52057
+        93
       ],
       "qualityGuard": {
         "evaluated": true,
@@ -92,9 +94,9 @@
         "axis": "y",
         "candidateBBox": [
           7,
-          10.47943,
+          7,
           93,
-          89.52057
+          93
         ],
         "controlBBox": [
           15.4624,
@@ -102,15 +104,15 @@
           84.9504,
           89.13
         ],
-        "candidateSpan": 79.04114000000001,
+        "candidateSpan": 86,
         "controlSpan": 74.82,
-        "selectedSpan": 79.04114000000001,
+        "selectedSpan": 86,
         "minimumRatio": 0.9,
         "minimumControlSpan": 45,
         "absoluteLossThreshold": 5,
         "reason": "no-material-loss"
       },
-      "svgSha256": "32b581f5ff517488805fd7d182689631ae17845d8cf62514a677aac04289321a"
+      "svgSha256": "e2c17ff6740f5468fa2a24f4dae8887e255d38e90d9e1b6f72be11ebbf305cfc"
     },
     {
       "sourceIDS": "⿱⿰日月心",
@@ -125,13 +127,13 @@
         100
       ],
       "bbox": [
-        16.02573,
         7,
-        83.97427,
+        7,
+        93,
         93
       ],
       "qualityGuard": null,
-      "svgSha256": "097e4e1cc90a479423b05442f297d1e188ab30982b8d104d1601cde8a11b341c"
+      "svgSha256": "7798c4bd1ef3b7b388607c294f7553a7cc7b0a950d098d231067a26bcdf5189b"
     },
     {
       "sourceIDS": "⿰⿱人中月",
@@ -147,9 +149,9 @@
       ],
       "bbox": [
         7,
-        11.59954,
+        7,
         93,
-        88.40046
+        93
       ],
       "qualityGuard": {
         "evaluated": true,
@@ -157,9 +159,9 @@
         "axis": "y",
         "candidateBBox": [
           7,
-          11.59954,
+          7,
           93,
-          88.40046
+          93
         ],
         "controlBBox": [
           9.2704,
@@ -167,15 +169,15 @@
           84.9504,
           91.1424
         ],
-        "candidateSpan": 76.80091999999999,
+        "candidateSpan": 86,
         "controlSpan": 81.4592,
-        "selectedSpan": 76.80091999999999,
+        "selectedSpan": 86,
         "minimumRatio": 0.9,
         "minimumControlSpan": 45,
         "absoluteLossThreshold": 5,
         "reason": "no-material-loss"
       },
-      "svgSha256": "47123438665e809ff330b90cb63f950e55b2ec03bb8a7b367b70d8dfa87d1169"
+      "svgSha256": "98ad35970d4b91f36671fc54b9a3bf2cdba0718afabc1827097a37269cda7c59"
     },
     {
       "sourceIDS": "⿱一一",
@@ -191,12 +193,12 @@
       ],
       "bbox": [
         7,
-        41.20686,
+        20.525,
         93,
-        58.79314
+        77.775
       ],
       "qualityGuard": null,
-      "svgSha256": "6e8243ca962d6d93f7698516a38dfe64e56fe979919e1d9f49a2759343643a27"
+      "svgSha256": "8300057b9797ae317f5ef9a7207201c64b962a7ed9d9def0634a661462fecc56"
     },
     {
       "sourceIDS": "⿰一一",
@@ -212,9 +214,9 @@
       ],
       "bbox": [
         7,
-        46.62322,
+        43.125,
         93,
-        53.37678
+        56.875
       ],
       "qualityGuard": {
         "evaluated": true,
@@ -222,9 +224,9 @@
         "axis": "y",
         "candidateBBox": [
           7,
-          46.62322,
+          43.125,
           93,
-          53.37678
+          56.875
         ],
         "controlBBox": [
           9.2704,
@@ -232,15 +234,15 @@
           91.1424,
           47.85
         ],
-        "candidateSpan": 6.753559999999993,
+        "candidateSpan": 13.75,
         "controlSpan": 8.600000000000001,
-        "selectedSpan": 6.753559999999993,
+        "selectedSpan": 13.75,
         "minimumRatio": 0.9,
         "minimumControlSpan": 45,
         "absoluteLossThreshold": 5,
         "reason": "sparse-cross-axis"
       },
-      "svgSha256": "51404abbf079ad1f7559d35b8c0d4d265435a8935d1602512777b95b5e49d276"
+      "svgSha256": "b00f59b7d23a285b12ecc3854d2fffe7701d2a667c21429c5a2da8ab61e794d3"
     },
     {
       "sourceIDS": "⿱人一",
@@ -256,12 +258,12 @@
       ],
       "bbox": [
         7,
-        26.23025,
+        7,
         93,
-        73.76975
+        82.025
       ],
       "qualityGuard": null,
-      "svgSha256": "d5c54f3f2a65fdebaa02147c9590655d13a40ed03e133fa57bea23f3bbe9feea"
+      "svgSha256": "33a5ac9fb7d1ad56c8ea9432ad013b5304f913e5f9fca5f4d8247e3b4a532255"
     },
     {
       "sourceIDS": "⿱天中",
@@ -276,13 +278,13 @@
         100
       ],
       "bbox": [
-        15.00433,
         7,
-        84.99567,
+        7,
+        93,
         93
       ],
       "qualityGuard": null,
-      "svgSha256": "8b681587e399e65e6bd57d5b8e3dfcca3799f5a8865f7bace8d7feced051474b"
+      "svgSha256": "337af5de91af9e3af4c4365d3aa983983408f07ede5d714913932afd0f3de9fd"
     },
     {
       "sourceIDS": "⿱八口",
@@ -298,19 +300,19 @@
       ],
       "bbox": [
         7,
-        7.42708,
+        7,
         93,
-        92.57292
+        93
       ],
       "qualityGuard": null,
-      "svgSha256": "7bbf8477148fc014c3eb7022d9914d85dd8d7a5e8de0fabd5f1fb9702b1ee00c"
+      "svgSha256": "ff313a19fae737eecc5e52ca078beb88c8eb7da7f445999c94a05c8bfa2dca55"
     },
     {
       "sourceIDS": "⿲木木木",
       "render": "ready",
-      "layoutMode": "same-font-geometric-fallback",
-      "outputKind": "same-font-geometric-outline",
-      "reason": "cross-axis-occupancy-loss",
+      "layoutMode": "optical",
+      "outputKind": "optical-outline",
+      "reason": null,
       "viewBox": [
         0,
         0,
@@ -318,20 +320,20 @@
         100
       ],
       "bbox": [
-        8.161,
-        10.87,
-        91.839,
-        89.13
+        7,
+        7,
+        93,
+        93
       ],
       "qualityGuard": {
         "evaluated": true,
-        "applied": true,
+        "applied": false,
         "axis": "y",
         "candidateBBox": [
           7,
-          24.32931,
+          7,
           93,
-          75.67069
+          93
         ],
         "controlBBox": [
           8.161,
@@ -339,15 +341,15 @@
           91.839,
           89.13
         ],
-        "candidateSpan": 51.341379999999994,
+        "candidateSpan": 86,
         "controlSpan": 78.25999999999999,
-        "selectedSpan": 78.25999999999999,
+        "selectedSpan": 86,
         "minimumRatio": 0.9,
         "minimumControlSpan": 45,
         "absoluteLossThreshold": 5,
-        "reason": "cross-axis-occupancy-loss"
+        "reason": "no-material-loss"
       },
-      "svgSha256": "02e40a961edea764a00f92bf75e947bc8b6a45c3968766b145f83d2323437554"
+      "svgSha256": "c74244ba18858d3c592a070bde2b0f345d23d8ea1ec550b596e43b412c76cbf8"
     },
     {
       "sourceIDS": "⿳一口一",
@@ -363,19 +365,19 @@
       ],
       "bbox": [
         7,
-        22.33606,
+        14.125,
         93,
-        77.66394
+        85.875
       ],
       "qualityGuard": null,
-      "svgSha256": "62c2477754d1ac86d80501db6c298906f171526a152e99c275b4a00962bcc6f7"
+      "svgSha256": "f91ab1307665c47d838a0c03f2d01701eae39c8526291b883060b17749582131"
     },
     {
       "sourceIDS": "⿰乃至",
       "render": "ready",
-      "layoutMode": "same-font-geometric-fallback",
-      "outputKind": "same-font-geometric-outline",
-      "reason": "cross-axis-occupancy-loss",
+      "layoutMode": "optical",
+      "outputKind": "optical-outline",
+      "reason": null,
       "viewBox": [
         0,
         0,
@@ -383,20 +385,20 @@
         100
       ],
       "bbox": [
-        8.8576,
-        12.59,
-        91.1424,
-        89.13
+        7,
+        7,
+        93,
+        93
       ],
       "qualityGuard": {
         "evaluated": true,
-        "applied": true,
+        "applied": false,
         "axis": "y",
         "candidateBBox": [
           7,
-          19.83058,
+          7,
           93,
-          80.16942
+          93
         ],
         "controlBBox": [
           8.8576,
@@ -404,15 +406,15 @@
           91.1424,
           89.13
         ],
-        "candidateSpan": 60.338840000000005,
+        "candidateSpan": 86,
         "controlSpan": 76.53999999999999,
-        "selectedSpan": 76.53999999999999,
+        "selectedSpan": 86,
         "minimumRatio": 0.9,
         "minimumControlSpan": 45,
         "absoluteLossThreshold": 5,
-        "reason": "cross-axis-occupancy-loss"
+        "reason": "no-material-loss"
       },
-      "svgSha256": "133d838791eee151ee426d29235c60781276d2a2cd69230e5d1b7b2bd24bc9b0"
+      "svgSha256": "a5bf1937c103a4fa8ea8ab5b95c55f495d732d193ae25b71b360ea2499ed65b2"
     }
   ]
 }

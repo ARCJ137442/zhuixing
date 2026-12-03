@@ -2,7 +2,7 @@
   "source": "https://github.com/yi-bai/ids/blob/267e3fb5d0a32de63128e67ef2f329277cc4013c/ids_lv0.txt",
   "license": "MIT",
   "rawStrictRows": 11325,
-  "normalization": "No global stripping of locale or variant markers. Strict unannotated rows plus six existing reviewed records and two separately reviewed definitions.",
+  "normalization": "No global stripping of locale or variant markers. Strict unannotated rows plus six existing reviewed records and four separately reviewed definitions. The 佨/抱 rows come from the SHA-locked known-regression expectations; the 贝/貝 rows come from the local ids_lv2 reference table and await upstream commit verification.",
   "reviewedDefinitions": [
     {
       "character": "保",
@@ -13,6 +13,28 @@
       "character": "呆",
       "ids": "⿱口木",
       "raw": "⿱口.木.(.);⿱口.木d(T)"
+    },
+    {
+      "character": "佨",
+      "ids": "⿰亻包",
+      "raw": "佨\t⿰亻包.(.);⿰亻包J(J)"
+    },
+    {
+      "character": "抱",
+      "ids": "⿰扌包",
+      "raw": "抱\t⿰扌包.(.);⿰扌包J(J)"
+    },
+    {
+      "character": "贝",
+      "ids": "⿱冂人",
+      "raw": "贝\t⿱冂人",
+      "sourceNote": "local ids_lv2 reference table; upstream commit pending verification"
+    },
+    {
+      "character": "貝",
+      "ids": "⿱目八",
+      "raw": "貝\t⿱目八",
+      "sourceNote": "local ids_lv2 reference table; upstream commit pending verification"
     }
   ],
   "limits": "Dataset-scoped candidates, not universal glyph or etymology equivalence; unsupported variants retained in frozen source."

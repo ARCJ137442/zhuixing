@@ -15,5 +15,7 @@ app/editor-mode-spec 是早期设计矩阵，不自动表示完成验收。具�
 
 - [0.3.0 当前增量](SOURCE-0.3.0.md)：递归构形与白名单命令。
 
-- [当前已知阻断](KNOWN-ISSUES.md)：0.3.1未发布候选，10项门禁3失败。
+- [当前已知问题](KNOWN-ISSUES.md)：0.3.1未发布候选；三项已知回归已修复，门禁10/10。
+- [0.3.1已知回归修复记录](FIX-0.3.1-KNOWN-REGRESSIONS.md)：数据追加、验证命令与未验收边界。
 - [0.3.1品牌来源](SOURCE-0.3.1.md)。
+- [zi.tools 组字渲染调查](ZITOOLS-RENDERING-NOTES.md)：KAGE/API 证据、布局反推、许可边界与缀形实现映射。
