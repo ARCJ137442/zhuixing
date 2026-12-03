@@ -1,0 +1,34 @@
+{
+  "source": "0.4.0 (origin/main d645515) + vector composition port",
+  "sanitized_html_sha256": "9fe9058dbb077834e4929827c0b9b62ca0a6ef7bf285481aaf98f27abe6fed7d",
+  "identical_runtime_scripts": null,
+  "release_status": "unpublished-vector-composition-candidate",
+  "known_regressions": {
+    "required": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "files": {
+    "app/index.html": "9fe9058dbb077834e4929827c0b9b62ca0a6ef7bf285481aaf98f27abe6fed7d",
+    "app/recursive-ids.rows.json": "79756aa8115c7b721254575c0973feabf7180270078ebe424c9ece5a728102e7",
+    "app/document.md": "d8006f1d6690d3a42c08c29c57e1f95170c3418010c7dbcb2cefbe5085d7ac15",
+    "app/recursive-ids-provenance.json": "e6275f69c85ce11ad28dbd44bdfa5fcc4909064c9b3a89af1a9088f948f7573b",
+    "app/optical-engine-source/assets.json": "da1c81131dd81dacd50ee605d18f5b8e09b72b53458b2bf3b742245dfa4d72c9",
+    "app/optical-engine-source/optical.cjs": "9f86089ffa8cdf79066f0fdb1818879b3d7af5f246379027a8dfa6f8bc1d67ce",
+    "app/optical-engine-source/provenance.json": "41a871fe63d4b546ecb8b74d5fe66e7998e3245c29d7f76f43ff4e14159c1d80",
+    "app/optical-engine-source/generated-assets-report.json": "4a83cddc40d79a83d753fa0e231bbef7e6eb944212674645d20bd4ad002b5dc3",
+    "app/optical-engine-source/FONT-LICENSE-SourceHanSerif.txt": "106ee758912b601ae919140d5940bc19854278988642c31e977bb42131198a21",
+    "app/optical-engine-source/browser/optical-browser.js": "e633eededde721bd49ed50953e6935d0ea87f807ebcd9f8fadaf7ad438b9d842",
+    "app/optical-browser.js": "c15d4ce3bc825f0a0dec29d85f0dccde8119ba3726f4907028c7c959bb42b382",
+    "app/scripts/build_optical_assets.py": "f7122057a14cebba795b9aaaf17ca062f8415d00069b8273e9a42ed9f106e10c",
+    "docs/ZITOOLS-RENDERING-NOTES.md": "752243b357903a55a1c8c1d104734aabfb676f9ab9a409a5be1f7dedb2317121",
+    "docs/FIX-0.4.0-VECTOR-COMPOSITION.md": "1f7722ddd1ee652add803006c436be4ff635e9207531d909f932204ebd68c393",
+    "tests/known-regressions/current-target.json": "4d1a1068e7228b899cbc2e085b3b44c81d359fe3f0980ea2c4f39a6d4e139fca",
+    "tests/engine/target-lock.json": "e9190c7f7f09d6ac74c6166788e049922c25bc14712dbac6d76a7eea5b287bb7",
+    "app/recursive-audit-results.json": "6e27faea0c15d69fe04d79499cbf5ec01bc0aec9e70b43d14f9fdaaf9ab69dc1"
+  },
+  "recursive_rows": {
+    "count": 11338,
+    "characters": 11010
+  }
+}

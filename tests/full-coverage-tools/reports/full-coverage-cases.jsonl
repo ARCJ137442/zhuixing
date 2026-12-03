@@ -16027,7 +16027,7 @@
 {"char":"貚","codePoint":"U+8C9A","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
 {"char":"貛","codePoint":"U+8C9B","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
 {"char":"貜","codePoint":"U+8C9C","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
-{"char":"貝","codePoint":"U+8C9D","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
+{"char":"貝","codePoint":"U+8C9D","common3500":false,"rawRows":1,"directForms":["⿱目八"],"status":"unique","fallback":true,"reverseSplit":true,"join":true,"ambiguousSplitSafe":false,"direct":true}
 {"char":"貞","codePoint":"U+8C9E","common3500":false,"rawRows":1,"directForms":["⿱⺊貝"],"status":"unique","fallback":true,"reverseSplit":true,"join":true,"ambiguousSplitSafe":false,"direct":true}
 {"char":"貟","codePoint":"U+8C9F","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
 {"char":"負","codePoint":"U+8CA0","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
@@ -16155,7 +16155,7 @@
 {"char":"贚","codePoint":"U+8D1A","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
 {"char":"贛","codePoint":"U+8D1B","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
 {"char":"贜","codePoint":"U+8D1C","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
-{"char":"贝","codePoint":"U+8D1D","common3500":true,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
+{"char":"贝","codePoint":"U+8D1D","common3500":true,"rawRows":1,"directForms":["⿱冂人"],"status":"unique","fallback":true,"reverseSplit":true,"join":true,"ambiguousSplitSafe":false,"direct":true}
 {"char":"贞","codePoint":"U+8D1E","common3500":true,"rawRows":1,"directForms":["⿱⺊贝"],"status":"unique","fallback":true,"reverseSplit":true,"join":true,"ambiguousSplitSafe":false,"direct":true}
 {"char":"负","codePoint":"U+8D1F","common3500":true,"rawRows":1,"directForms":["⿱⺈贝"],"status":"unique","fallback":true,"reverseSplit":true,"join":true,"ambiguousSplitSafe":false,"direct":true}
 {"char":"贠","codePoint":"U+8D20","common3500":false,"rawRows":0,"directForms":[],"status":"missing-candidate","fallback":false,"reverseSplit":false,"join":false,"ambiguousSplitSafe":false,"direct":false}
