@@ -16,5 +16,7 @@ jobs:
           node-version: '22'
       - run: node scripts/test.mjs
       - run: node tests/engine/run.cjs
+      - name: Optical bundle consistency (embedded block, source bundle, mirror, provenance)
+        run: node tests/bundle-consistency/check-bundles.cjs
       - name: Known regressions must pass
         run: node tests/known-regressions/tools/known_gate.cjs
