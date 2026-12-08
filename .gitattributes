@@ -1,0 +1,22 @@
+# 换行策略：本仓库有按字节锁定的清单（*.sha256、source-*-manifest.json、
+# bundle-provenance），跨平台检出必须保持字节一致。规则来源：开发规范 EW-02。
+#
+# 索引里原本已是 LF；本文件让工作区也固定为 LF，避免 Windows 的
+# core.autocrlf=true 把检出内容改成 CRLF，导致哈希对不上。
+* text=auto eol=lf
+
+# Windows 启动器需要 CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# 二进制不做转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.zip binary
